@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-09T09:00:00+00:00","level":"INFO","service":"api","message":"Application started"}
+{"timestamp":"2026-12-09T09:05:00+00:00","level":"ERROR","service":"api","message":"Database connection timeout"}
+{"timestamp":"2026-12-09T09:06:00+00:00","level":"ERROR","service":"api","message":"Database connection timeout"}
+{"timestamp":"2026-12-09T09:07:00+00:00","level":"WARNING","service":"worker","message":"Retry scheduled"}
+{"timestamp":"2026-12-09T09:08:00+00:00","level":"ERROR","service":"worker","message":"Job failed"}
